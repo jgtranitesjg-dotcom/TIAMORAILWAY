@@ -1,9 +1,9 @@
 import express, { type Express, type Request, type Response } from "express";
 import cors from "cors";
 import cookieParser from "cookie-parser";
-import * as helmet from "helmet";
-import * as rateLimit from "express-rate-limit";
-import * as pinoHttp from "pino-http";
+import helmet from "helmet";
+import rateLimit from "express-rate-limit";
+import pinoHttp from "pino-http";
 import router from "./routes";
 import { logger } from "./lib/logger";
 
