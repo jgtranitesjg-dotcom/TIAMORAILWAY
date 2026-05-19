@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "caU-FzVeYzzuJRq6TQXNn"
+uri = "file://ventura-os.tar.gz"
+type = "unspecified"
+title = "VENTURA OS — Proyecto Completo"
